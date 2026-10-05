@@ -69,7 +69,7 @@
  
  # Whether to run the tigera/operator in zap development logging mode. When true, the operator
  # logs at debug level using a human-readable console encoder and emits stacktraces on warnings.
-@@ -152,13 +168,46 @@
+@@ -152,13 +168,52 @@
  
  # Image and registry configuration for the tigera/operator pod.
  tigeraOperator:
@@ -99,6 +99,12 @@
 +      node: "v3.33.1-build20261228"
 +      third-party-cni-plugins: "v3.33.1-build20261228"
 +      whisker: "v3.33.1-build20261228"
++
++# Migration is opt-in and requires CRD ownership to be coordinated first.
++migrateToV3: false
++migration:
++  image: rancher/hardened-calico-migration
++  tag: v3.33.1-build20261222
 +
 +
 +# Config required by Windows nodes
