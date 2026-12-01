@@ -1,5 +1,1176 @@
 apiVersion: v1
 entries:
+  rancher-vsphere-csi:
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.8.0
+      created: "2026-12-01T18:23:16.501459907Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 61a24e6ef62297240ff6abc285458d205d860d1c773dc46083b38d0f6c2486bd
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+        - email: derek.nola@suse.com
+          name: Derek Nola
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.8.0-rancher2.tgz
+      version: 3.8.0-rancher2
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.8.0
+      created: "2026-11-12T22:11:20.064566263Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 118a9e34fc7ffd75857c27fb5bef6a4e1bc8cd455109922ef9447b8338f1ce26
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+        - email: derek.nola@suse.com
+          name: Derek Nola
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.8.0-rancher1.tgz
+      version: 3.8.0-rancher1
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.8.0
+      created: "2026-10-26T16:59:01.06953612Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: b81ef08b1471d19fea8debebd34a36fde063a2457993f693757b95bc3b019f01
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+        - email: derek.nola@suse.com
+          name: Derek Nola
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.8.0-rancher000.tgz
+      version: 3.8.0-rancher000
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-10-23T17:26:24.501676962Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: db75b68c34415899de23b77b4faa7e5ed24efe180356d8278cb6a7b6310784ab
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher800.tgz
+      version: 3.7.3-rancher800
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-10-12T19:33:55.301388951Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 17d1106e1475a01a96af2f5a54fdf049eec2139ed3c3d8c673db2f2be4fd0622
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher700.tgz
+      version: 3.7.3-rancher700
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-09-22T17:38:27.512135066Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 347b630d7de164b36aac37cfc96e68015f49fe70037306977d0efeb12f480589
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher500.tgz
+      version: 3.7.3-rancher500
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-09-14T17:13:10.21557474Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 51f9279d10a9124e7981e3ba9fcbd10e9f920c77a670efee58a192eefdcf84d2
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher400.tgz
+      version: 3.7.3-rancher400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-09-09T22:59:31.939096071Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 8b947ff6988828c050e800a48963cb476ff1e64602a519ccdd4458a3f8b1fea2
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher300.tgz
+      version: 3.7.3-rancher300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-09-09T20:32:58.483773232Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 19b5721a7140daf76931599b62e1e22171bd9452e482ae3833175a7a414d9783
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher200.tgz
+      version: 3.7.3-rancher200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.3
+      created: "2026-09-01T17:47:42.278365936Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: b9cd9e112754799a25d790d66f266c410e64939703ef5ce48172c421a431a014
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher100.tgz
+      version: 3.7.3-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-31T23:11:18.190293166Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 71649860e4d65d04af9a8f0f0263bca3bd46eab88e10868f8c4306add83052a4
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher700.tgz
+      version: 3.7.2-rancher700
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-31T15:46:50.127718699Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 159a516c18f0f99661713d81bf19055ba59978bbea3365fd5befb1fcd3ca1f6f
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher600.tgz
+      version: 3.7.2-rancher600
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-30T17:08:09.035608794Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 127d839c06cd0e8f0dbef755c4f6c6e12a512a98c300b49180ba9b9e97e097eb
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher500.tgz
+      version: 3.7.2-rancher500
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-22T23:00:26.79444937Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 6ab83f1dbbb40db4745e0a470f5fffb1e7a2b3bd107f38d37904e71ad0789f20
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher400.tgz
+      version: 3.7.2-rancher400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-10T18:13:56.158848508Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: fcb16da7848e123b088763f420e357afa5089802977469b086c150df52d30afc
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher300.tgz
+      version: 3.7.2-rancher300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-07T18:37:03.132837772Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 23a75964562040253fbc20b9f4f0c74c34d9116e0c10839046e63d96c6b8ff1a
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher200.tgz
+      version: 3.7.2-rancher200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.7.2
+      created: "2026-07-07T17:07:04.071764507Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 6883b437fddc102c43ee1124d64d65f3447b378dfcbfa8a093bc858969f272f2
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher100.tgz
+      version: 3.7.2-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.6.0
+      created: "2026-04-29T18:35:51.230092763Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: a9756a40e3b40161d0c67e030edc9dd448253572be652e4d13b6ba8d12b7c095
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.0-rancher100.tgz
+      version: 3.7.0-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.36.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.6.0
+      created: "2025-12-23T15:51:41.258187073Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 88a4f21bb5623a12687734c7db5f972f755a97ed4878d602ef8f7847f9eecdaf
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.6.0-rancher100.tgz
+      version: 3.6.0-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.35.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.5.0
+      created: "2025-12-08T23:24:43.715487491Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 2d1eb08b2ff02d66f26bcefd06a8be9fa08340fdcad81bf42116657ef4815fce
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.5.0-rancher200.tgz
+      version: 3.5.0-rancher200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.35.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.5.0
+      created: "2025-09-05T18:04:16.091578118Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: f59e54d3288b4a49901d2a4550f1c3968e422f777e56337019bc2814abf1da2c
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.5.0-rancher100.tgz
+      version: 3.5.0-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.33.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher9
+      created: "2025-02-10T22:08:47.827734416Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 3123f348c2421da96610f9a477fb59bcbe983c906652b059acd32cf4e2c4ffe9
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher900.tgz
+      version: 3.3.1-rancher900
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.33.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher8
+      created: "2024-12-21T01:46:08.411180485Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: e39ae125cd36dbfbfb93b41aeeacf0497cda69585bd9ca9b35977e3c4f836257
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher800.tgz
+      version: 3.3.1-rancher800
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher7
+      created: "2024-11-06T19:31:11.061198692Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: a09288ccf3e037de65cebc657321f638a7e5296b48e0f2c836fed4a2a8ff2b0b
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher700.tgz
+      version: 3.3.1-rancher700
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher6
+      created: "2024-09-20T21:25:44.080108666Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: bb00d830752f49f5e0f37b2c163b77bec09df87e5d02b07fb8c5f7e78a7df49e
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher600.tgz
+      version: 3.3.1-rancher600
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.34.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher10
+      created: "2025-04-30T21:25:59.856672209Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 01d8d30e16e030a5ffc20bb1154cfae6a285cf373493401c01dbab80e6d04c95
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher1000.tgz
+      version: 3.3.1-rancher1000
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.1-rancher1
+      created: "2024-08-28T22:47:31.693178282Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: a018c32d540972231683eff0890745a297653338cb42c5e26077b2c8f72bde01
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher100.tgz
+      version: 3.3.1-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.31.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.3.0-rancher1
+      created: "2024-07-11T17:11:50.189707966Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: ddf344dd076bb316dc4a165bd2ea3158e477f49eb332f6713be3c6bca17a1275
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.0-rancher100.tgz
+      version: 3.3.0-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.1.2-rancher4
+      created: "2024-04-18T17:18:00.091284942Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 608ef252fd4645d894d17e324d3c6788eec78b800abb537d001f1c6a7abdd42b
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher400.tgz
+      version: 3.1.2-rancher400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.1.2-rancher3
+      created: "2024-04-12T18:29:33.692889434Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: c8a361f294139fd8fe06ee85a6fba65b9320bb13f25bd3d1b92fc4e6a5c10234
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher300.tgz
+      version: 3.1.2-rancher300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.1.2-rancher1
+      created: "2024-03-05T21:16:52.570642669Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 0fdd56b4de4484845f7621d6b85cda82a248b8841e121847e3cf8eebfd93e055
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher101.tgz
+      version: 3.1.2-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.1.2-rancher1
+      created: "2024-03-05T00:18:40.566563856Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 46cb3360b57a40c9a3b1d925b71201a022a8570f2636829814b1c012f0753615
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher100.tgz
+      version: 3.1.2-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.28.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.0.1-rancher1
+      created: "2023-05-26T17:03:49.205384894Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: e35a262bd77005e3774eb6e15814434c4f9a7792845871465cc226d32bfc5b00
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: anna.blendermann@suse.com
+          name: Andy Blendermann
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.0.1-rancher101.tgz
+      version: 3.0.1-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.28.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 3.0.1-rancher1
+      created: "2023-05-22T19:44:34.819330841Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: c29c8f2efba9e4395fe2bfd89b777ae72a8c504d114ac6bca1bcb586e5ebd375
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Jiaqi Luo
+        - email: anna.blendermann@suse.com
+          name: Andy Blendermann
+        - email: brad.davidson@suse.com
+          name: Brad Davidson
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.0.1-rancher100.tgz
+      version: 3.0.1-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.6.2-rancher2
+      created: "2023-04-06T23:24:02.323796697Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: cbf24c1f26d31195366e38d4e1f8ee2b7ca6861a20aebdd682face7a207a369c
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.2-rancher200.tgz
+      version: 2.6.2-rancher200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.6.2-rancher1
+      created: "2022-11-08T23:23:35.224110515Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 33b0dc237d820c4dbf4f8df1feddbb4875905787f9cebb44f954023bdd60438c
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.2-rancher100.tgz
+      version: 2.6.2-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.6.1-rancher1
+      created: "2022-10-05T23:04:00.299796256Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 567a92e1f1073e7ce08f729134802712ded9c769bb6a467eb230c6bf12804794
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.1-rancher101.tgz
+      version: 2.6.1-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.6.1-rancher1
+      created: "2022-11-08T21:55:15.933897207Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: fc7523d7bb020459f563845bc15151a8740a13fa2f6999c4aae7d4cbe8d9aab2
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jiaqi.luo@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.1-rancher100.tgz
+      version: 2.6.1-rancher100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.24.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0 < 2.7.0-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.6.0-rancher1
+      created: "2022-09-29T22:05:40.251096872Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: d02e2798e045ea98d72378183a58fb0a52a61a307a6e42fe2817b03c9d218501
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jamie.phillips@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.0-rancher101.tgz
+      version: 2.6.0-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.24.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.5.1-rancher1
+      created: "2022-04-04T14:23:17.025435241Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 6dd91682ed4d6618562d7248ba6c5dfbf071da97b3c849bf4bb7dd61a368a5d4
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: jamie.phillips@suse.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.5.1-rancher101.tgz
+      version: 2.5.1-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.21.0-0 < 1.24.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux,windows
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.5.0-rancher1
+      created: "2022-03-22T02:42:49.033161399Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: 5baa3e5825a50a602fdb1fe15aaa5a9afbaa5ec038f18ddad44fd98a39db241c
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: caleb@rancher.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.5.0-rancher101.tgz
+      version: 2.5.0-rancher101
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: vSphere CSI
+        catalog.cattle.io/kube-version: '>= 1.19.0-0 < 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/permits-os: linux,windows
+        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
+        catalog.cattle.io/release-name: vsphere-csi
+      apiVersion: v1
+      appVersion: 2.4.1-rancher1
+      created: "2022-03-05T00:37:27.411891336Z"
+      description: vSphere Cloud Storage Interface (CSI)
+      digest: d1fa0b9d9b9cb6d39c7c1cd52dfb2215942cdf8eb40e34d990d289ae785b8795
+      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
+      keywords:
+        - infrastructure
+      maintainers:
+        - email: caleb@rancher.com
+          name: Rancher
+      name: rancher-vsphere-csi
+      sources:
+        - https://github.com/kubernetes-sigs/vsphere-csi-driver
+      urls:
+        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.4.1-rancher100.tgz
+      version: 2.4.1-rancher100
   rancher-vsphere-cpi:
     - annotations:
         catalog.cattle.io/certified: rancher
@@ -30350,1147 +31521,6 @@ entries:
       urls:
         - assets/rke2-security-responder/rke2-security-responder-0.1.301.tgz
       version: 0.1.301
-  rancher-vsphere-csi:
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.8.0
-      created: "2026-11-12T22:11:20.064566263Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 118a9e34fc7ffd75857c27fb5bef6a4e1bc8cd455109922ef9447b8338f1ce26
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-        - email: derek.nola@suse.com
-          name: Derek Nola
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.8.0-rancher1.tgz
-      version: 3.8.0-rancher1
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.8.0
-      created: "2026-10-26T16:59:01.06953612Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: b81ef08b1471d19fea8debebd34a36fde063a2457993f693757b95bc3b019f01
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-        - email: derek.nola@suse.com
-          name: Derek Nola
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.8.0-rancher000.tgz
-      version: 3.8.0-rancher000
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-10-23T17:26:24.501676962Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: db75b68c34415899de23b77b4faa7e5ed24efe180356d8278cb6a7b6310784ab
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher800.tgz
-      version: 3.7.3-rancher800
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-10-12T19:33:55.301388951Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 17d1106e1475a01a96af2f5a54fdf049eec2139ed3c3d8c673db2f2be4fd0622
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher700.tgz
-      version: 3.7.3-rancher700
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.38.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-09-22T17:38:27.512135066Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 347b630d7de164b36aac37cfc96e68015f49fe70037306977d0efeb12f480589
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher500.tgz
-      version: 3.7.3-rancher500
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-09-14T17:13:10.21557474Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 51f9279d10a9124e7981e3ba9fcbd10e9f920c77a670efee58a192eefdcf84d2
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher400.tgz
-      version: 3.7.3-rancher400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-09-09T22:59:31.939096071Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 8b947ff6988828c050e800a48963cb476ff1e64602a519ccdd4458a3f8b1fea2
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher300.tgz
-      version: 3.7.3-rancher300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-09-09T20:32:58.483773232Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 19b5721a7140daf76931599b62e1e22171bd9452e482ae3833175a7a414d9783
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher200.tgz
-      version: 3.7.3-rancher200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.3
-      created: "2026-09-01T17:47:42.278365936Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: b9cd9e112754799a25d790d66f266c410e64939703ef5ce48172c421a431a014
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.3-rancher100.tgz
-      version: 3.7.3-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-31T23:11:18.190293166Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 71649860e4d65d04af9a8f0f0263bca3bd46eab88e10868f8c4306add83052a4
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher700.tgz
-      version: 3.7.2-rancher700
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-31T15:46:50.127718699Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 159a516c18f0f99661713d81bf19055ba59978bbea3365fd5befb1fcd3ca1f6f
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher600.tgz
-      version: 3.7.2-rancher600
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-30T17:08:09.035608794Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 127d839c06cd0e8f0dbef755c4f6c6e12a512a98c300b49180ba9b9e97e097eb
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher500.tgz
-      version: 3.7.2-rancher500
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-22T23:00:26.79444937Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 6ab83f1dbbb40db4745e0a470f5fffb1e7a2b3bd107f38d37904e71ad0789f20
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher400.tgz
-      version: 3.7.2-rancher400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-10T18:13:56.158848508Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: fcb16da7848e123b088763f420e357afa5089802977469b086c150df52d30afc
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher300.tgz
-      version: 3.7.2-rancher300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-07T18:37:03.132837772Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 23a75964562040253fbc20b9f4f0c74c34d9116e0c10839046e63d96c6b8ff1a
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher200.tgz
-      version: 3.7.2-rancher200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.7.2
-      created: "2026-07-07T17:07:04.071764507Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 6883b437fddc102c43ee1124d64d65f3447b378dfcbfa8a093bc858969f272f2
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.2-rancher100.tgz
-      version: 3.7.2-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.37.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.6.0
-      created: "2026-04-29T18:35:51.230092763Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: a9756a40e3b40161d0c67e030edc9dd448253572be652e4d13b6ba8d12b7c095
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.7.0-rancher100.tgz
-      version: 3.7.0-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.36.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.6.0
-      created: "2025-12-23T15:51:41.258187073Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 88a4f21bb5623a12687734c7db5f972f755a97ed4878d602ef8f7847f9eecdaf
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.6.0-rancher100.tgz
-      version: 3.6.0-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.35.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.5.0
-      created: "2025-12-08T23:24:43.715487491Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 2d1eb08b2ff02d66f26bcefd06a8be9fa08340fdcad81bf42116657ef4815fce
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.5.0-rancher200.tgz
-      version: 3.5.0-rancher200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.35.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.5.0
-      created: "2025-09-05T18:04:16.091578118Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: f59e54d3288b4a49901d2a4550f1c3968e422f777e56337019bc2814abf1da2c
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.5.0-rancher100.tgz
-      version: 3.5.0-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.33.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher9
-      created: "2025-02-10T22:08:47.827734416Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 3123f348c2421da96610f9a477fb59bcbe983c906652b059acd32cf4e2c4ffe9
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher900.tgz
-      version: 3.3.1-rancher900
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.33.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher8
-      created: "2024-12-21T01:46:08.411180485Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: e39ae125cd36dbfbfb93b41aeeacf0497cda69585bd9ca9b35977e3c4f836257
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher800.tgz
-      version: 3.3.1-rancher800
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher7
-      created: "2024-11-06T19:31:11.061198692Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: a09288ccf3e037de65cebc657321f638a7e5296b48e0f2c836fed4a2a8ff2b0b
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher700.tgz
-      version: 3.3.1-rancher700
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher6
-      created: "2024-09-20T21:25:44.080108666Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: bb00d830752f49f5e0f37b2c163b77bec09df87e5d02b07fb8c5f7e78a7df49e
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher600.tgz
-      version: 3.3.1-rancher600
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.34.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher10
-      created: "2025-04-30T21:25:59.856672209Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 01d8d30e16e030a5ffc20bb1154cfae6a285cf373493401c01dbab80e6d04c95
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher1000.tgz
-      version: 3.3.1-rancher1000
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.27.0-0 < 1.32.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.1-rancher1
-      created: "2024-08-28T22:47:31.693178282Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: a018c32d540972231683eff0890745a297653338cb42c5e26077b2c8f72bde01
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.1-rancher100.tgz
-      version: 3.3.1-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.31.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.9.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.3.0-rancher1
-      created: "2024-07-11T17:11:50.189707966Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: ddf344dd076bb316dc4a165bd2ea3158e477f49eb332f6713be3c6bca17a1275
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.3.0-rancher100.tgz
-      version: 3.3.0-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.1.2-rancher4
-      created: "2024-04-18T17:18:00.091284942Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 608ef252fd4645d894d17e324d3c6788eec78b800abb537d001f1c6a7abdd42b
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher400.tgz
-      version: 3.1.2-rancher400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.1.2-rancher3
-      created: "2024-04-12T18:29:33.692889434Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: c8a361f294139fd8fe06ee85a6fba65b9320bb13f25bd3d1b92fc4e6a5c10234
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher300.tgz
-      version: 3.1.2-rancher300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.1.2-rancher1
-      created: "2024-03-05T21:16:52.570642669Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 0fdd56b4de4484845f7621d6b85cda82a248b8841e121847e3cf8eebfd93e055
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher101.tgz
-      version: 3.1.2-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.8.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.1.2-rancher1
-      created: "2024-03-05T00:18:40.566563856Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 46cb3360b57a40c9a3b1d925b71201a022a8570f2636829814b1c012f0753615
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.1.2-rancher100.tgz
-      version: 3.1.2-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.28.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.0.1-rancher1
-      created: "2023-05-26T17:03:49.205384894Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: e35a262bd77005e3774eb6e15814434c4f9a7792845871465cc226d32bfc5b00
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: anna.blendermann@suse.com
-          name: Andy Blendermann
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.0.1-rancher101.tgz
-      version: 3.0.1-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.28.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 3.0.1-rancher1
-      created: "2023-05-22T19:44:34.819330841Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: c29c8f2efba9e4395fe2bfd89b777ae72a8c504d114ac6bca1bcb586e5ebd375
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Jiaqi Luo
-        - email: anna.blendermann@suse.com
-          name: Andy Blendermann
-        - email: brad.davidson@suse.com
-          name: Brad Davidson
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-3.0.1-rancher100.tgz
-      version: 3.0.1-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.6.2-rancher2
-      created: "2023-04-06T23:24:02.323796697Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: cbf24c1f26d31195366e38d4e1f8ee2b7ca6861a20aebdd682face7a207a369c
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.2-rancher200.tgz
-      version: 2.6.2-rancher200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.6.2-rancher1
-      created: "2022-11-08T23:23:35.224110515Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 33b0dc237d820c4dbf4f8df1feddbb4875905787f9cebb44f954023bdd60438c
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.2-rancher100.tgz
-      version: 2.6.2-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.6.1-rancher1
-      created: "2022-10-05T23:04:00.299796256Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 567a92e1f1073e7ce08f729134802712ded9c769bb6a467eb230c6bf12804794
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.1-rancher101.tgz
-      version: 2.6.1-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.26.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.6.1-rancher1
-      created: "2022-11-08T21:55:15.933897207Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: fc7523d7bb020459f563845bc15151a8740a13fa2f6999c4aae7d4cbe8d9aab2
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jiaqi.luo@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.1-rancher100.tgz
-      version: 2.6.1-rancher100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.24.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0 < 2.7.0-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.6.0-rancher1
-      created: "2022-09-29T22:05:40.251096872Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: d02e2798e045ea98d72378183a58fb0a52a61a307a6e42fe2817b03c9d218501
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jamie.phillips@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.6.0-rancher101.tgz
-      version: 2.6.0-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.20.0-0 < 1.24.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.5.1-rancher1
-      created: "2022-04-04T14:23:17.025435241Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 6dd91682ed4d6618562d7248ba6c5dfbf071da97b3c849bf4bb7dd61a368a5d4
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: jamie.phillips@suse.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.5.1-rancher101.tgz
-      version: 2.5.1-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.21.0-0 < 1.24.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux,windows
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.5.0-rancher1
-      created: "2022-03-22T02:42:49.033161399Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: 5baa3e5825a50a602fdb1fe15aaa5a9afbaa5ec038f18ddad44fd98a39db241c
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: caleb@rancher.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.5.0-rancher101.tgz
-      version: 2.5.0-rancher101
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: vSphere CSI
-        catalog.cattle.io/kube-version: '>= 1.19.0-0 < 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/permits-os: linux,windows
-        catalog.cattle.io/rancher-version: '>= 2.6.0-0 <= 2.6.100-0'
-        catalog.cattle.io/release-name: vsphere-csi
-      apiVersion: v1
-      appVersion: 2.4.1-rancher1
-      created: "2022-03-05T00:37:27.411891336Z"
-      description: vSphere Cloud Storage Interface (CSI)
-      digest: d1fa0b9d9b9cb6d39c7c1cd52dfb2215942cdf8eb40e34d990d289ae785b8795
-      icon: https://charts.rancher.io/assets/logos/vsphere-csi.svg
-      keywords:
-        - infrastructure
-      maintainers:
-        - email: caleb@rancher.com
-          name: Rancher
-      name: rancher-vsphere-csi
-      sources:
-        - https://github.com/kubernetes-sigs/vsphere-csi-driver
-      urls:
-        - assets/rancher-vsphere-csi/rancher-vsphere-csi-2.4.1-rancher100.tgz
-      version: 2.4.1-rancher100
   rke2-gateway-api-crd:
     - apiVersion: v2
       appVersion: v1.7.0
