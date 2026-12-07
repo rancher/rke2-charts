@@ -16,12 +16,15 @@ set_section_value() {
 	sed -i -E "/^$2:/,/^[^[:space:]#]/ s/^([[:space:]]+$3: )$4\$/\1$5/" "$1"
 }
 
+# bump_package PACKAGE FLAG_VAR
+# Increment packageVersion of PACKAGE once per run, tracked by FLAG_VAR.
 bump_package() {
-	if [ "$new_package" = false ]; then
-		package_version=$(yq '.packageVersion' packages/rke2-multus/package.yaml)
+	local package_file="packages/$1/package.yaml"
+	if [ "${!2}" = false ]; then
+		package_version=$(yq '.packageVersion' "$package_file")
 		new_version=$(printf "%02d" $((10#$package_version + 1)))
-		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus/package.yaml
-		new_package=true
+		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" "$package_file"
+		printf -v "$2" true
 	fi
 }
 if [ -n "$CNI_PLUGINS_VERSION" ]; then
@@ -49,18 +52,13 @@ if [ -n "$NETWORK_CONTROLLER_VERSION" ]; then
 	if [ "$current_network_controller_version" != "$NETWORK_CONTROLLER_VERSION" ]; then
 		echo "Updating dynamic network controller version to $NETWORK_CONTROLLER_VERSION"
 		set_section_value packages/rke2-multus/charts/values.yaml dynamicNetworksController primeTag "$current_network_controller_version" "$NETWORK_CONTROLLER_VERSION"
-		bump_package
+		bump_package rke2-multus new_package
 	fi
-	current_network_controller_version=$(yq '.dynamicNetworksController.image.tag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
+	current_network_controller_version=$(yq '.dynamicNetworksController.image.primeTag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
 	if [ "$current_network_controller_version" != "$NETWORK_CONTROLLER_VERSION" ]; then
 		echo "Updating dynamic network controller version to $NETWORK_CONTROLLER_VERSION"
-		sed -i "s/$current_network_controller_version/$NETWORK_CONTROLLER_VERSION/g" packages/rke2-multus-1.34-1.36/charts/values.yaml
-		if [ "$new_package36" = false ]; then
-			package_version=$(yq '.packageVersion' packages/rke2-multus-1.34-1.36/package.yaml)
-			new_version=$(printf "%02d" $((10#$package_version + 1)))
-			sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus-1.34-1.36/package.yaml
-			new_package36=true
-		fi
+		set_section_value packages/rke2-multus-1.34-1.36/charts/values.yaml dynamicNetworksController primeTag "$current_network_controller_version" "$NETWORK_CONTROLLER_VERSION"
+		bump_package rke2-multus-1.34-1.36 new_package36
 	fi
 fi
 if [ -n "$MIRRORED_NETWORK_CONTROLLER_VERSION" ]; then
@@ -68,7 +66,13 @@ if [ -n "$MIRRORED_NETWORK_CONTROLLER_VERSION" ]; then
 	if [ "$current_mirrored_network_controller_version" != "$MIRRORED_NETWORK_CONTROLLER_VERSION" ]; then
 		echo "Updating mirrored dynamic network controller version to $MIRRORED_NETWORK_CONTROLLER_VERSION"
 		set_section_value packages/rke2-multus/charts/values.yaml dynamicNetworksController tag "$current_mirrored_network_controller_version" "$MIRRORED_NETWORK_CONTROLLER_VERSION"
-		bump_package
+		bump_package rke2-multus new_package
+	fi
+	current_mirrored_network_controller_version=$(yq '.dynamicNetworksController.image.tag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
+	if [ "$current_mirrored_network_controller_version" != "$MIRRORED_NETWORK_CONTROLLER_VERSION" ]; then
+		echo "Updating mirrored dynamic network controller version to $MIRRORED_NETWORK_CONTROLLER_VERSION for 1.34-1.36"
+		set_section_value packages/rke2-multus-1.34-1.36/charts/values.yaml dynamicNetworksController tag "$current_mirrored_network_controller_version" "$MIRRORED_NETWORK_CONTROLLER_VERSION"
+		bump_package rke2-multus-1.34-1.36 new_package36
 	fi
 fi
 if [ -n "$MULTI_NETWORKPOLICY_VERSION" ]; then
@@ -76,7 +80,13 @@ if [ -n "$MULTI_NETWORKPOLICY_VERSION" ]; then
 	if [ "$current_mnp_version" != "$MULTI_NETWORKPOLICY_VERSION" ]; then
 		echo "Updating multi-networkpolicy-nftables version to $MULTI_NETWORKPOLICY_VERSION"
 		set_section_value packages/rke2-multus/charts/values.yaml multiNetworkPolicy primeTag "$current_mnp_version" "$MULTI_NETWORKPOLICY_VERSION"
-		bump_package
+		bump_package rke2-multus new_package
+	fi
+	current_mnp_version=$(yq '.multiNetworkPolicy.image.primeTag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
+	if [ "$current_mnp_version" != "$MULTI_NETWORKPOLICY_VERSION" ]; then
+		echo "Updating multi-networkpolicy-nftables version to $MULTI_NETWORKPOLICY_VERSION for 1.34-1.36"
+		set_section_value packages/rke2-multus-1.34-1.36/charts/values.yaml multiNetworkPolicy primeTag "$current_mnp_version" "$MULTI_NETWORKPOLICY_VERSION"
+		bump_package rke2-multus-1.34-1.36 new_package36
 	fi
 fi
 if [ -n "$MIRRORED_MULTI_NETWORKPOLICY_VERSION" ]; then
@@ -84,7 +94,13 @@ if [ -n "$MIRRORED_MULTI_NETWORKPOLICY_VERSION" ]; then
 	if [ "$current_mirrored_mnp_version" != "$MIRRORED_MULTI_NETWORKPOLICY_VERSION" ]; then
 		echo "Updating mirrored multi-networkpolicy-nftables version to $MIRRORED_MULTI_NETWORKPOLICY_VERSION"
 		set_section_value packages/rke2-multus/charts/values.yaml multiNetworkPolicy tag "$current_mirrored_mnp_version" "$MIRRORED_MULTI_NETWORKPOLICY_VERSION"
-		bump_package
+		bump_package rke2-multus new_package
+	fi
+	current_mirrored_mnp_version=$(yq '.multiNetworkPolicy.image.tag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
+	if [ "$current_mirrored_mnp_version" != "$MIRRORED_MULTI_NETWORKPOLICY_VERSION" ]; then
+		echo "Updating mirrored multi-networkpolicy-nftables version to $MIRRORED_MULTI_NETWORKPOLICY_VERSION for 1.34-1.36"
+		set_section_value packages/rke2-multus-1.34-1.36/charts/values.yaml multiNetworkPolicy tag "$current_mirrored_mnp_version" "$MIRRORED_MULTI_NETWORKPOLICY_VERSION"
+		bump_package rke2-multus-1.34-1.36 new_package36
 	fi
 fi
 # Note: we use sed instead of yq to update the packageVersion field
