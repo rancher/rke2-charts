@@ -7,7 +7,6 @@ ISSUE_TITLE="Updatecli failed for canal ${CALICO_VERSION} / ${FLANNEL_VERSION}"
 trap report-error EXIT INT
 
 bump_package=false
-reset_package=false
 
 if [ -n "$FLANNEL_VERSION" ]; then
 	current_flannel_version=$(yq '.flannel.image.tag' packages/rke2-canal/charts/values.yaml)
@@ -34,22 +33,24 @@ if [ -n "$CALICO_VERSION" ]; then
 			.calico.nodeImage.tag = \"$CALICO_VERSION\" |
 			.calico.kubeControllerImage.tag = \"$CALICO_VERSION\"" packages/rke2-canal/charts/values.yaml
 		app_version=$(echo "$CALICO_VERSION" | grep -Eo 'v[0-9]+.[0-9]+.[0-9]+')
-		current_app_version=$(yq '.appVersion' packages/rke2-canal/charts/Chart.yaml)
 		yq -i ".version = \"$CALICO_VERSION\" |
 			.appVersion = \"$app_version\"" packages/rke2-canal/charts/Chart.yaml
-		if [ "$current_app_version" != "$app_version" ]; then
-			reset_package=true
-		else
-			bump_package=true
-		fi
+		bump_package=true
 	fi
 fi
 
-# packageVersion is appended to the chart patch version, so only reset it on a new calico x.y.z
-if [ "$reset_package" = true ]; then
-	sed -i "s/packageVersion:.*/packageVersion: 01/g" packages/rke2-canal/package.yaml
-elif [ "$bump_package" = true ]; then
-	package_version=$(yq '.packageVersion' packages/rke2-canal/package.yaml)
-	new_version=$(printf "%02d" $((10#$package_version + 1)))
-	sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-canal/package.yaml
+if [ "$bump_package" = true ]; then
+	# Calculate the bump against the PR base, not an earlier update on the same branch.
+	base_ref="refs/remotes/origin/${UPDATECLI_BASE_BRANCH:?}"
+	base_chart=$(git show "$base_ref:packages/rke2-canal/charts/Chart.yaml")
+	base_app_version=$(yq -e '.appVersion' <<< "$base_chart")
+	current_app_version=$(yq -e '.appVersion' packages/rke2-canal/charts/Chart.yaml)
+	if [ "$base_app_version" != "$current_app_version" ]; then
+		sed -i "s/packageVersion:.*/packageVersion: 01/g" packages/rke2-canal/package.yaml
+	else
+		base_package=$(git show "$base_ref:packages/rke2-canal/package.yaml")
+		package_version=$(yq -e '.packageVersion' <<< "$base_package")
+		new_version=$(printf "%02d" $((10#$package_version + 1)))
+		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-canal/package.yaml
+	fi
 fi
