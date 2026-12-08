@@ -30,7 +30,6 @@ make prepare >&2
 find $package/charts -name '*.orig' -delete
 
 updated=false
-new_chart=false
 if [ -n "$CNI_PLUGINS_VERSION" ] && [ "$(yq '.flannel.flannel_cni.image.tag' $values)" != "$CNI_PLUGINS_VERSION" ]; then
 	echo "Updating CNI plugin version to $CNI_PLUGINS_VERSION"
 	yq -i -c '.flannel.flannel_cni.image.tag = strenv(CNI_PLUGINS_VERSION)' $values
@@ -47,19 +46,21 @@ if [ -n "$FLANNEL_VERSION" ] && [ "$(yq '.flannel.image.tag' $values)" != "$FLAN
 		check_upstream_chart "$current_app_version" "$APP_VERSION"
 		yq -i '.version = strenv(APP_VERSION) | .appVersion = strenv(APP_VERSION)' $package/charts/Chart.yaml
 		yq -i '.url = "https://github.com/flannel-io/flannel/releases/download/" + strenv(APP_VERSION) + "/flannel.tgz"' $package/package.yaml
-		new_chart=true
 	fi
 fi
 
-# yq retags leading-zero values (08/09), so use sed for packageVersion
-if [ "$new_chart" = true ]; then
-	sed -i "s/packageVersion:.*/packageVersion: 01/g" $package/package.yaml
-elif [ "$updated" = true ]; then
-	package_version=$(yq '.packageVersion' $package/package.yaml)
-	new_version=$(printf "%02d" $((10#$package_version + 1)))
-	sed -i "s/packageVersion:.*/packageVersion: $new_version/g" $package/package.yaml
-fi
 if [ "$updated" = true ]; then
+	# Calculate the bump against the PR base, not an earlier update on the same branch.
+	base_package=$(git show "refs/remotes/origin/${UPDATECLI_BASE_BRANCH:?}:$package/package.yaml")
+	base_url=$(yq -e '.url' <<< "$base_package")
+	current_url=$(yq -e '.url' "$package/package.yaml")
+	if [ "$base_url" != "$current_url" ]; then
+		sed -i "s/packageVersion:.*/packageVersion: 01/g" "$package/package.yaml"
+	else
+		package_version=$(yq -e '.packageVersion' <<< "$base_package")
+		new_version=$(printf "%02d" $((10#$package_version + 1)))
+		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" "$package/package.yaml"
+	fi
 	make patch
 fi
 make clean >&2

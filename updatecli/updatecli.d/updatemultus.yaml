@@ -111,6 +111,8 @@ targets:
           value: '{{ source "multi_networkpolicy" }}'
         - name: MIRRORED_MULTI_NETWORKPOLICY_VERSION
           value: '{{ source "mirrored_multi_networkpolicy" }}'
+        - name: UPDATECLI_BASE_BRANCH
+          value: '{{ .github.branch }}'
         - name: PATH
         - name: UPDATECLI_GITHUB_WORKFLOW_URL
         - name: GH_TOKEN

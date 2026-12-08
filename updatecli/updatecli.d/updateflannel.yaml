@@ -49,6 +49,8 @@ targets:
           value: '{{ source "flannel" }}'
         - name: CNI_PLUGINS_VERSION
           value: '{{ source "cni_plugins" }}'
+        - name: UPDATECLI_BASE_BRANCH
+          value: '{{ .github.branch }}'
         - name: PATH
         - name: UPDATECLI_GITHUB_WORKFLOW_URL
         - name: GH_TOKEN
