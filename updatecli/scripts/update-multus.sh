@@ -17,12 +17,21 @@ set_section_value() {
 }
 
 # bump_package PACKAGE FLAG_VAR
-# Increment packageVersion of PACKAGE once per run, tracked by FLAG_VAR.
+# Set packageVersion relative to the PR base, once per run, tracked by FLAG_VAR.
 bump_package() {
 	local package_file="packages/$1/package.yaml"
 	if [ "${!2}" = false ]; then
-		package_version=$(yq '.packageVersion' "$package_file")
-		new_version=$(printf "%02d" $((10#$package_version + 1)))
+		local base_ref="refs/remotes/origin/${UPDATECLI_BASE_BRANCH:?}" base_chart base_app_version current_app_version base_package package_version new_version
+		base_chart=$(git show "$base_ref:packages/$1/charts/Chart.yaml")
+		base_app_version=$(yq -e '.appVersion' <<< "$base_chart")
+		current_app_version=$(yq -e '.appVersion' "packages/$1/charts/Chart.yaml")
+		if [ "$base_app_version" != "$current_app_version" ]; then
+			new_version=01
+		else
+			base_package=$(git show "$base_ref:$package_file")
+			package_version=$(yq -e '.packageVersion' <<< "$base_package")
+			new_version=$(printf "%02d" $((10#$package_version + 1)))
+		fi
 		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" "$package_file"
 		printf -v "$2" true
 	fi
@@ -32,19 +41,13 @@ if [ -n "$CNI_PLUGINS_VERSION" ]; then
 	if [ "$current_cni_plugins_version" != "$CNI_PLUGINS_VERSION" ]; then
 		echo "Updating CNI plugin version to $CNI_PLUGINS_VERSION"
 		sed -i "s/$current_cni_plugins_version/$CNI_PLUGINS_VERSION/g" packages/rke2-multus/charts/values.yaml
-		package_version=$(yq '.packageVersion' packages/rke2-multus/package.yaml)
-		new_version=$(printf "%02d" $((10#$package_version + 1)))
-		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus/package.yaml
-		new_package=true
+		bump_package rke2-multus new_package
 	fi
         current_cni_plugins_version=$(yq '.cniplugins.image.tag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
 	if [ "$current_cni_plugins_version" != "$CNI_PLUGINS_VERSION" ]; then
 		echo "Updating CNI plugin version to $CNI_PLUGINS_VERSION"
 		sed -i "s/$current_cni_plugins_version/$CNI_PLUGINS_VERSION/g" packages/rke2-multus-1.34-1.36/charts/values.yaml
-		package_version=$(yq '.packageVersion' packages/rke2-multus-1.34-1.36/package.yaml)
-		new_version=$(printf "%02d" $((10#$package_version + 1)))
-		sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus-1.34-1.36/package.yaml
-		new_package36=true
+		bump_package rke2-multus-1.34-1.36 new_package36
 	fi
 fi
 if [ -n "$NETWORK_CONTROLLER_VERSION" ]; then
@@ -120,11 +123,7 @@ if [ -n "$MULTUS_VERSION" ]; then
 			sed -i "s/packageVersion:.*/packageVersion: 01/g" packages/rke2-multus/package.yaml
 		else
 			sed -i "s/  tag: $current_multus_version/  tag: $MULTUS_VERSION/g" packages/rke2-multus/charts/values.yaml
-			if [ "$new_package" = false ]; then
-				package_version=$(yq '.packageVersion' packages/rke2-multus/package.yaml)
-				new_version=$(printf "%02d" $((10#$package_version + 1)))
-				sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus/package.yaml
-			fi
+			bump_package rke2-multus new_package
 		fi
 	fi
 	current_multus_version=$(yq '.image.tag' packages/rke2-multus-1.34-1.36/charts/values.yaml)
@@ -138,11 +137,7 @@ if [ -n "$MULTUS_VERSION" ]; then
 			sed -i "s/packageVersion:.*/packageVersion: 01/g" packages/rke2-multus-1.34-1.36/package.yaml
 		else
 			sed -i "s/  tag: $current_multus_version/  tag: $MULTUS_VERSION/g" packages/rke2-multus-1.34-1.36/charts/values.yaml
-			if [ "$new_package36" = false ]; then
-				package_version=$(yq '.packageVersion' packages/rke2-multus-1.34-1.36/package.yaml)
-				new_version=$(printf "%02d" $((10#$package_version + 1)))
-				sed -i "s/packageVersion:.*/packageVersion: $new_version/g" packages/rke2-multus-1.34-1.36/package.yaml
-			fi
+			bump_package rke2-multus-1.34-1.36 new_package36
 		fi
 	fi
 fi
