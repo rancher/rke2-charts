@@ -111,13 +111,13 @@ spec:
               valueFrom:
                 fieldRef:
                     fieldPath: spec.nodeName
-          image: {{ template "system_default_registry" . }}{{ .Values.dynamicNetworksController.image.repository }}:{{ .Values.dynamicNetworksController.image.tag }}
+          image: {{ include "rke2-multus.image" (dict "root" $ "image" .Values.dynamicNetworksController.image "name" "dynamicNetworksController.image") }}
           command: [ "/dynamic-networks-controller" ]
           args:
             - "-config=/etc/dynamic-networks-controller/dynamic-networks-config.json"
             - "-v=5"
           {{- if .Values.pod.resources.enabled }}
-          resources: {{- toYaml .Values.pod.resources.dynamicNetworksController | nindent 10 }}
+          resources: {{- toYaml .Values.pod.resources.dynamicNetworksController | nindent 12 }}
           {{- end }}
           securityContext:
             privileged: true
