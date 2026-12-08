@@ -3,6 +3,50 @@ entries:
   rke2-multus:
     - apiVersion: v1
       appVersion: 4.3.2
+      created: "2026-12-08T19:29:59.695602339Z"
+      dependencies:
+        - condition: rke2-whereabouts.enabled
+          name: rke2-whereabouts
+          repository: file://./charts/rke2-whereabouts
+          version: 0.9.4
+      description: Multus Helm chart for Kubernetes
+      digest: 1a78fb4c56c42ecfa1cce93ae1ea11379b0200d0ee3357f54aea1651013ff445
+      home: https://github.com/k8snetworkplumbingwg/multus-cni
+      icon: https://raw.githubusercontent.com/k8snetworkplumbingwg/multus-cni/master/doc/images/Multus.png
+      maintainers:
+        - email: charts@rancher.com
+          name: Rancher Labs
+      name: rke2-multus
+      sources:
+        - https://github.com/intel/multus-cni
+      type: application
+      urls:
+        - assets/rke2-multus/rke2-multus-4.3.210.tgz
+      version: 4.3.210
+    - apiVersion: v2
+      appVersion: 4.3.2
+      created: "2026-12-08T19:29:59.694533905Z"
+      dependencies:
+        - condition: rke2-whereabouts.enabled
+          name: rke2-whereabouts
+          repository: file://./charts/rke2-whereabouts
+          version: 0.9.4+v1.3436
+      description: Multus Helm chart for Kubernetes
+      digest: 0b6e6977248d14cadc8eee126aa992f8c6da28268b7f27e947325da388730f35
+      home: https://github.com/k8snetworkplumbingwg/multus-cni
+      icon: https://raw.githubusercontent.com/k8snetworkplumbingwg/multus-cni/master/doc/images/Multus.png
+      maintainers:
+        - email: charts@rancher.com
+          name: Rancher Labs
+      name: rke2-multus
+      sources:
+        - https://github.com/intel/multus-cni
+      type: application
+      urls:
+        - assets/rke2-multus/rke2-multus-4.3.209+v1.3436.tgz
+      version: 4.3.209+v1.3436
+    - apiVersion: v1
+      appVersion: 4.3.2
       created: "2026-12-08T13:39:06.073281635Z"
       dependencies:
         - condition: rke2-whereabouts.enabled
@@ -3757,6 +3801,15 @@ entries:
         - assets/rke2-multus/rke2-multus-v3.7.1-build2021041601.tgz
       version: v3.7.1-build2021041601
   rke2-multus-crd:
+    - apiVersion: v1
+      created: "2026-12-08T19:29:59.695963553Z"
+      description: Installs the CRDs for rke2-multus
+      digest: c830f98221ac11dda063b8437796a4b317d93205a672aaf5707ce45804e1e8d9
+      name: rke2-multus-crd
+      type: application
+      urls:
+        - assets/rke2-multus-crd/rke2-multus-crd-4.3.210.tgz
+      version: 4.3.210
     - apiVersion: v1
       created: "2026-12-08T13:39:06.073615076Z"
       description: Installs the CRDs for rke2-multus
