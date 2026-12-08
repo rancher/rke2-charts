@@ -1,5 +1,5 @@
 url: local
 workingDir: charts
-packageVersion: 17
+packageVersion: 18
 # whereabouts is only used as a dependency of multus
 doNotRelease: true
