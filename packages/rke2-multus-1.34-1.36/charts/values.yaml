@@ -149,7 +149,7 @@ tolerations:
 cniplugins:
   image:
     repository: rancher/hardened-cni-plugins
-    tag: v1.10.0-build20261126
+    tag: v1.10.0-build20261207
 
   # skipcnis is a comma separated list of cni binaries to skip from
   # installing.
@@ -186,7 +186,7 @@ dynamicNetworksController:
     tag: v0.3.9
     # used instead of repository/tag when global.prime.enabled=true
     primeRepository: rancher/hardened-multus-dynamic-networks-controller
-    primeTag: v0.3.9-build20261120
+    primeTag: v0.3.9-build20261207
     pullPolicy: IfNotPresent
   priorityClassName: ""
   sockets:
