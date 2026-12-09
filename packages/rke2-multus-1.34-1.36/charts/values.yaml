@@ -200,7 +200,7 @@ multiNetworkPolicy:
   enabled: false
   image:
     repository: rancher/mirrored-k8snetworkplumbingwg-multi-networkpolicy-nftables
-    tag: v0.1.0
+    tag: v0.2.0
     # used instead of repository/tag when global.prime.enabled=true
     primeRepository: rancher/hardened-multi-networkpolicy-nftables
     primeTag: v0.1.0-build20261012
