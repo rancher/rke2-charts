@@ -74,7 +74,7 @@ flannel:
 calico:
   cniPlugins:
     repository: "rancher/hardened-cni-plugins"
-    tag: "v1.10.0-build20261208"
+    tag: "v1.10.0-build20261209"
   # CNI installation image.
   cniImage:
     repository: rancher/hardened-calico
