@@ -90,7 +90,7 @@
 +    enabled: false
 +    operator:
 +      image: "rancher/hardened-calico-operator"
-+      version: "v1.44.1-build20261118"
++      version: "v1.44.1-build20261208"
 +    imageTagOverrides:
 +      calico: "v3.33.1-build20261209"
 +      envoy-gateway: "v3.33.1-build20261209"
