@@ -21,6 +21,22 @@ if [ -n "$CALICO_PRIME_VERSION" ]; then
 	fi
 fi
 
+if [ -n "${CALICO_OPERATOR_PRIME_VERSION:-}" ]; then
+	current_calico_operator_prime_version=$(sed -n '/^+    operator:/,/^+    imageTagOverrides:/ {
+		s|^+      version: "\(v[0-9][0-9.]*-build[0-9][0-9]*\)"$|\1|p
+	}' packages/rke2-calico/generated-changes/patch/values.yaml.patch)
+	if [ -z "$current_calico_operator_prime_version" ]; then
+		echo "Unable to find the Calico Prime operator image version in values.yaml.patch" >&2
+		exit 1
+	fi
+	if [ "$current_calico_operator_prime_version" != "$CALICO_OPERATOR_PRIME_VERSION" ]; then
+		echo "Updating Calico Prime operator image to $CALICO_OPERATOR_PRIME_VERSION"
+		sed -i "/^+    operator:/,/^+    imageTagOverrides:/ s/^\(+      version: \).*/\1\"$CALICO_OPERATOR_PRIME_VERSION\"/" \
+			packages/rke2-calico/generated-changes/patch/values.yaml.patch
+		IMAGES_UPDATED=true
+	fi
+fi
+
 if [ "$IMAGES_UPDATED" = true ]; then
 	package_version=$(yq '.packageVersion' packages/rke2-calico/package.yaml)
 	new_version=$(printf "%02d" $((10#$package_version + 1)))
@@ -37,7 +53,7 @@ if [ -n "$CALICO_VERSION" ]; then
 		current_tigera_operator_version=$(yq '.tigeraOperator.version' workdir/tigera-operator/values.yaml)
 		rm -fr workdir
 		sed -i "s/ version: .*/ version: $CALICO_VERSION/g" packages/rke2-calico/generated-changes/patch/Chart.yaml.patch
-		sed -i "s/   version: .*/   version: $current_tigera_operator_version/g" packages/rke2-calico/generated-changes/patch/values.yaml.patch
+		sed -i "s/^   version: .*/   version: $current_tigera_operator_version/g" packages/rke2-calico/generated-changes/patch/values.yaml.patch
 		sed -i "s/   tag: .*/   tag: $CALICO_VERSION/g" packages/rke2-calico/generated-changes/patch/values.yaml.patch
 		sed -i "s/ appVersion: .*/ appVersion: $CALICO_VERSION/g" packages/rke2-calico-crd/generated-changes/patch/Chart.yaml.patch
 		sed -i "s/ version: .*/ version: $CALICO_VERSION/g" packages/rke2-calico-crd/generated-changes/patch/Chart.yaml.patch
