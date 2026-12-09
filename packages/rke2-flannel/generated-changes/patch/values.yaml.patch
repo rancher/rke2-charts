@@ -23,7 +23,7 @@
 -      repository: ghcr.io/flannel-io/flannel-cni-plugin
 -      tag: v1.10.0-flannel1
 +      repository: rancher/hardened-cni-plugins
-+      tag: v1.10.0-build20261208
++      tag: v1.10.0-build20261209
    # cniBinDir is the directory to which the flannel CNI binary is installed.
    cniBinDir: "/opt/cni/bin"
    # cniConfDir is the directory where the CNI configuration is located.
