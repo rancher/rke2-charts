@@ -5,14 +5,22 @@
 +{{- $kubernetesIngressNGINX := (include "providers.kubernetesIngressNGINX.values" . | fromYaml) -}}
  {{- $proxyMinVersion := index .Chart.Annotations "traefik.io/proxy-min-version" }}
  {{- $proxyMaxVersion := index .Chart.Annotations "traefik.io/proxy-max-version" }}
- {{- if (ne $version "experimental-v3.0") }}
-@@ -49,15 +50,15 @@
+ {{- if eq ((semver $version).Compare (semver $proxyMinVersion)) -1 }}
+@@ -35,10 +36,10 @@
+   {{- if .Values.providers.kubernetesGateway.enabled }}
+     {{- fail "ERROR: Kubernetes Gateway provider requires ClusterRole. RBAC cannot be namespaced." }}
+   {{- end }}
+-  {{- if and .Values.providers.kubernetesIngressNGINX.enabled .Values.providers.kubernetesIngressNGINX.watchNamespaceSelector }}
++  {{- if and $kubernetesIngressNGINX.enabled $kubernetesIngressNGINX.watchNamespaceSelector }}
+     {{- fail "ERROR: Kubernetes Ingress NGINX watchNamespaceSelector requires ClusterRole. RBAC cannot be namespaced." }}
+   {{- end }}
+-  {{- if and (not .Values.providers.kubernetesIngress.enabled) (not .Values.providers.kubernetesCRD.enabled) (not .Values.providers.kubernetesIngressNGINX.enabled) (not .Values.providers.knative.enabled) }}
++  {{- if and (not .Values.providers.kubernetesIngress.enabled) (not .Values.providers.kubernetesCRD.enabled) (not $kubernetesIngressNGINX.enabled) (not .Values.providers.knative.enabled) }}
+     {{- fail "ERROR: namespaced rbac requires Kubernetes CRD, Kubernetes Ingress NGINX, Kubernetes Ingress, or Knative provider." }}
    {{- end }}
  {{- end }}
- 
--{{- if and (semverCompare "<v3.6.2-0" $version) (.Values.providers.kubernetesIngressNGINX).enabled}}
-+{{- if and (semverCompare "<v3.6.2-0" $version) $kubernetesIngressNGINX.enabled}}
-   {{- fail "ERROR: Kubernetes Ingress NGINX provider is only available for traefik >= v3.6.2." }}
+@@ -53,11 +54,11 @@
+   {{- end }}
  {{- end }}
  
 -{{- if and (.Values.providers.kubernetesIngressNGINX.modsec).enabled (not $.Values.hub.token) }}
@@ -22,33 +30,6 @@
  
 -{{- with .Values.providers.kubernetesIngressNGINX }}
 +{{- with $kubernetesIngressNGINX }}
-   {{- if and (semverCompare "<v3.7.0-0" $version) .enabled (or
-     (ne .proxyRequestBuffering nil)
-     (gt (.clientBodyBufferSize | int) 0)
-@@ -92,7 +93,7 @@
+   {{- if and .enabled (ne .disableNonTLSRouters nil) (semverCompare "<v3.8.0-0" $version) }}
+     {{- fail "ERROR: providers.kubernetesIngressNGINX.disableNonTLSRouters is only available for traefik >= v3.8.0." }}
    {{- end }}
- {{- end }}
- 
--{{- if and (semverCompare "<v3.7.0-ea.2" $version) (ne (.Values.providers.kubernetesIngressNGINX).strictValidatePathType nil) }}
-+{{- if and (semverCompare "<v3.7.0-ea.2" $version) (ne ($kubernetesIngressNGINX).strictValidatePathType nil) }}
-   {{- fail "ERROR: Kubernetes Ingress NGINX provider strictValidatePathType option requires traefik >= v3.7.0-ea.2." }}
- {{- end }}
- 
-@@ -100,7 +101,7 @@
-   {{- fail "ERROR: providers.precedence option requires traefik >= v3.7.0-rc.1." }}
- {{- end }}
- 
--{{- if and (semverCompare "<v3.7.0-rc.1" $version) (not (empty (.Values.providers.kubernetesIngressNGINX).globalAuthUrl)) }}
-+{{- if and (semverCompare "<v3.7.0-rc.1" $version) (not (empty ($kubernetesIngressNGINX).globalAuthUrl)) }}
-   {{- fail "ERROR: Kubernetes Ingress NGINX provider globalAuthUrl option requires traefik >= v3.7.0-rc.1." }}
- {{- end }}
- 
-@@ -290,7 +291,7 @@
-     {{- end }}
-   {{- end }}
- 
--  {{- if and (.Values.providers.kubernetesIngressNGINX.modsec).enabled (semverCompare "<v3.20.0-ea.8" $hubVersion) }}
-+  {{- if and ($kubernetesIngressNGINX.modsec).enabled (semverCompare "<v3.20.0-ea.8" $hubVersion) }}
-     {{ fail "ERROR: Kubernetes Ingress NGINX provider modsec option requires Traefik Hub >= v3.20.0-ea.8." }}
-   {{- end }}
- 
