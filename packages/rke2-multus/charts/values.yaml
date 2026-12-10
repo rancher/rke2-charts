@@ -202,7 +202,7 @@ multiNetworkPolicy:
     tag: v0.2.0
     # used instead of repository/tag when global.prime.enabled=true
     primeRepository: rancher/hardened-multi-networkpolicy-nftables
-    primeTag: v0.1.0-build20261012
+    primeTag: v0.2.0-build20261210
     pullPolicy: IfNotPresent
   # passed to --zap-log-level: debug, info, error, or an integer > 0 for extra debug verbosity
   logLevel: info
