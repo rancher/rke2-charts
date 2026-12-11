@@ -46,9 +46,9 @@
  {{- end -}}
  {{- define "providers.knative.namespaces" -}}
  {{- default (include "traefik.namespace" .) (join "," .Values.providers.knative.namespaces) }}
-@@ -633,3 +650,11 @@
-  {{- end }}
- {{- toYaml $ports }}
+@@ -651,3 +668,11 @@
+     {{- end }}
+   {{- end }}
  {{- end -}}
 +
 +{{- define "system_default_registry" -}}

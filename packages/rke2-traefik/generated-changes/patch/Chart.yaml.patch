@@ -1,6 +1,6 @@
 --- charts-original/Chart.yaml
 +++ charts/Chart.yaml
-@@ -23,7 +23,7 @@
+@@ -31,7 +31,7 @@
  - email: remi.buisson@traefik.io
    name: darkweaver87
  - name: jnoordsij

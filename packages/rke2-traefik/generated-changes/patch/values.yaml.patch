@@ -33,7 +33,7 @@
  
  core:  # @schema additionalProperties: false
    # -- Can be used to use globally v2 router syntax. Deprecated since v3.4 /!\.
-@@ -284,8 +284,8 @@
+@@ -286,8 +286,8 @@
    # -- Customize updateStrategy of Deployment or DaemonSet
    type: RollingUpdate
    rollingUpdate:
@@ -44,7 +44,7 @@
  
  readinessProbe:  # @schema additionalProperties: false
    # -- The number of consecutive failures allowed before considering the probe as failed.
-@@ -332,7 +332,7 @@
+@@ -334,7 +334,7 @@
      # -- Restricts the namespace where the cluster-wide TLSOption and TLSStore named `default` can be defined. When empty, any namespace is allowed. Requires traefik v3.7.11+.
      defaultTLSResourcesNamespace: ""
      # -- When the parameter is set, only resources containing an annotation with the same value are processed. Otherwise, resources missing the annotation, having an empty value, or the value traefik are processed. It will also set required annotation on Dashboard and Healthcheck IngressRoute when enabled.
@@ -53,7 +53,7 @@
      # -- See [upstream documentation](https://doc.traefik.io/traefik/reference/install-configuration/providers/kubernetes/kubernetes-ingress/#opt-providers-kubernetesIngress-labelselector)
      labelSelector: ""
      # -- Array of namespaces to watch. If left empty, Traefik watches all namespaces. . When using `rbac.namespaced`, it will watch helm release namespace and namespaces listed in this array.
-@@ -431,6 +431,9 @@
+@@ -433,6 +433,9 @@
    kubernetesIngressNGINX:
      # -- Enable Kubernetes Ingress NGINX provider
      enabled: false
@@ -63,7 +63,7 @@
      # -- Ingress Class Controller value this controller satisfies
      controllerClass: "k8s.io/ingress-nginx"
      # -- Name of the ingress class this controller satisfies
-@@ -904,6 +907,8 @@
+@@ -906,6 +909,8 @@
          insecureSkipVerify:  # @schema type:[boolean, null]
  
  global:
@@ -72,7 +72,7 @@
    checkNewVersion: true
    # -- Please take time to consider whether or not you wish to share anonymous data with us
    # See https://doc.traefik.io/traefik/contributing/data-collection/
-@@ -999,7 +1004,7 @@
+@@ -1001,7 +1006,7 @@
      # -- (bool) Enable this entrypoint as a default entrypoint. When a service doesn't explicitly set an entrypoint it will only use this entrypoint.
      asDefault:  # @schema type: [boolean, null]; default: null
      port: 8000
@@ -81,7 +81,7 @@
      # containerPort: 8000
      expose:
        default: true
-@@ -1064,7 +1069,7 @@
+@@ -1066,7 +1071,7 @@
      # asDefault: true
      port: 8443
      # -- (int) Use hostPort if set.
@@ -90,7 +90,7 @@
      # -- (int) Use containerPort if set.
      containerPort:  # @schema type:[integer, null]; minimum:0
      expose:
-@@ -1207,7 +1212,8 @@
+@@ -1209,7 +1214,8 @@
    # -- Additional entries here will be added to the Service [spec](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35/#servicespec-v1-core).
    # Cannot contain selector or ports entries.
    spec:
@@ -100,7 +100,7 @@
    # -- Can be used to create multiple Service.
    # See EXAMPLES.md for more details.
    additionalServices: {}  # @schema additionalProperties: {"type": "object", "additionalProperties": false, "properties": {"enabled": {"type": "boolean"}, "single": {"type": "boolean"}, "spec": {"type": "object"}, "labels": {"type": "object"}, "annotations": {"type": "object"}, "annotationsTCP": {"type": "object"}, "annotationsUDP": {"type": "object"}}}
-@@ -1301,7 +1307,8 @@
+@@ -1304,7 +1310,8 @@
  #        topologyKey: kubernetes.io/hostname
  
  # -- nodeSelector is the simplest recommended form of node selection constraint.
