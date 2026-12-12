@@ -15,7 +15,7 @@
      pullPolicy: IfNotPresent
      # Overrides the image tag whose default is the chart appVersion.
 -    tag: ""
-+    tag: "v8.7.1-build20261208"
++    tag: "v8.7.1-build20261211"
  
    imagePullSecrets: []
  
