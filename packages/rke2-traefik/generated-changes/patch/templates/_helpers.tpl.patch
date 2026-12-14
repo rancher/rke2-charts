@@ -46,7 +46,7 @@
  {{- end -}}
  {{- define "providers.knative.namespaces" -}}
  {{- default (include "traefik.namespace" .) (join "," .Values.providers.knative.namespaces) }}
-@@ -651,3 +668,11 @@
+@@ -655,3 +672,11 @@
      {{- end }}
    {{- end }}
  {{- end -}}
