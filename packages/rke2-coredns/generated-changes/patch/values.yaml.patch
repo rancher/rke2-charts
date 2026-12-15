@@ -161,7 +161,7 @@
      failureThreshold: 3
      successThreshold: 1
  
-@@ -484,3 +506,113 @@
+@@ -484,3 +506,119 @@
  
  # Configures initcontainers for the coredns deployment.
  initContainers: []
@@ -272,6 +272,12 @@
 +    requests:
 +      cpu: 25m
 +      memory: 5Mi
++
++  # livenessProbe fields for the node-cache container. The chart sets httpGet
++  # itself; any other probe field may be set here.
++  livenessProbe:
++    initialDelaySeconds: 60
++    timeoutSeconds: 5
 +
 +global:
 +  systemDefaultRegistry: ""

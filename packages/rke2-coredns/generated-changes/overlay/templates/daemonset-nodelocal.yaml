@@ -79,8 +79,9 @@ spec:
 {{- end}}
             path: /health
             port: 8080
-          initialDelaySeconds: 60
-          timeoutSeconds: 5
+{{- with .Values.nodelocal.livenessProbe }}
+{{ toYaml . | indent 10 }}
+{{- end }}
         volumeMounts:
 {{- if not .Values.nodelocal.use_cilium_lrp }}
         - mountPath: /run/xtables.lock
