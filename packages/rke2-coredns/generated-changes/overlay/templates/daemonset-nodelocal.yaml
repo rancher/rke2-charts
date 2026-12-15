@@ -79,7 +79,7 @@ spec:
 {{- end}}
             path: /health
             port: 8080
-{{- with .Values.nodelocal.livenessProbe }}
+{{- with omit (.Values.nodelocal.livenessProbe | default dict) "httpGet" "exec" "tcpSocket" "grpc" }}
 {{ toYaml . | indent 10 }}
 {{- end }}
         volumeMounts:
