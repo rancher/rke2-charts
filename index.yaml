@@ -1,5 +1,703 @@
 apiVersion: v1
 entries:
+  harvester-cloud-provider:
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.18
+      apiVersion: v2
+      appVersion: v0.2.11
+      created: "2026-12-15T16:30:45.852667054Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+          version: 0.11.0
+      description: A Helm chart for Harvester Cloud Provider
+      digest: bc8b8bf291b5ebcac35264c5a4da49540b1254994f9736fcf0b15314d0de34a0
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1801.tgz
+      version: 0.2.1801
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.17
+      apiVersion: v2
+      appVersion: v0.2.10
+      created: "2026-11-10T22:26:19.238336086Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+          version: 0.11.0
+      description: A Helm chart for Harvester Cloud Provider
+      digest: bd1ab3f024d985bf279f7ebdf4d2cca6ea381ea3c941d8023545328a6277ebcd
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1701.tgz
+      version: 0.2.1701
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.17
+      apiVersion: v2
+      appVersion: v0.2.10
+      created: "2026-10-27T15:15:09.121605774Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 0697caec6138e9153512e262fd0c5fb7367ad1dc40dbd703346ade7cbfd2a9d3
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1700.tgz
+      version: 0.2.1700
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.16
+      apiVersion: v2
+      appVersion: v0.2.9
+      created: "2026-10-08T16:58:57.098414571Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: a606ac75e458be581aa02b62a8a55148633bf15e8257c7bee5055d61c5a1769d
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1600.tgz
+      version: 0.2.1600
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.15
+      apiVersion: v2
+      appVersion: v0.2.8
+      created: "2026-08-14T17:36:10.630892991Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: e63b3da8bc2ab6ff23d99b44e68914a8b1051f5bcdf5884923a27c7a239dcc5f
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1500.tgz
+      version: 0.2.1500
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.14
+      apiVersion: v2
+      appVersion: v0.2.7
+      created: "2026-07-09T05:13:40.324664004Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 149fa8a264f15d66794eb8a63eda3d2a1a466073a502f6d7020b2d863071d48c
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1400.tgz
+      version: 0.2.1400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.13
+      apiVersion: v2
+      appVersion: v0.2.7
+      created: "2026-07-08T18:28:18.907297809Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 47875ad18ae7d71c5d0087449e5242ff3a4ccb471ac9f69d182aba834f7ff0bc
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1300.tgz
+      version: 0.2.1300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.12
+      apiVersion: v2
+      appVersion: v0.2.6
+      created: "2026-06-22T19:55:10.570665644Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 6c55cec5c1ad158f5a3398a4d14ac522f6719fbbbbf3274ba959913cc2fb7403
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1200.tgz
+      version: 0.2.1200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.11
+      apiVersion: v2
+      appVersion: v0.2.5
+      created: "2025-09-12T17:54:25.518876042Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: ec48b873392d210ce658dbba9dfdef3acc6252cc5bcb1049526c98159ddc7890
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1100.tgz
+      version: 0.2.1100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.10
+      apiVersion: v2
+      appVersion: v0.2.4
+      created: "2025-05-08T18:48:13.731095022Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://dependency_charts/kube-vip
+          version: 0.6.4
+      description: A Helm chart for Harvester Cloud Provider
+      digest: ac7fee164b9c80a3cf7b17e0c0f11aaebefb9372bb4522e4c47023d2ff836131
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1000.tgz
+      version: 0.2.1000
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.4
+      created: "2025-01-09T16:37:02.036900086Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://dependency_charts/kube-vip
+          version: 0.6.4
+      description: A Helm chart for Harvester Cloud Provider
+      digest: a86f131ea24843f4fc003f336ac8defb65a846a4676f92b3b8ebbfb26b5922e6
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.900.tgz
+      version: 0.2.900
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.4
+      created: "2025-01-09T03:11:02.010703005Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://dependency_charts/kube-vip
+          version: 0.6.4
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 03aa0d8797614caae19d002bb05a2b267d26dbead6320b4c2973167f5644176a
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.800.tgz
+      version: 0.2.800
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.4
+      created: "2025-01-07T01:47:30.734415528Z"
+      dependencies:
+        - condition: kube-vip.enabled
+          name: kube-vip
+          repository: file://./charts/kube-vip
+          version: 0.6.4
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 979e45ec0f7c4350b7434986cb5ec8d8c0bb9de06b9e6980742dde7ff4d92bf4
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.700.tgz
+      version: 0.2.700
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.0
+      created: "2024-08-29T15:18:17.808689901Z"
+      dependencies:
+        - name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 41b516e5f440e1dfec157e01e3c66d9a9abee10150d9d56d061539a94b7e2adf
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.600.tgz
+      version: 0.2.600
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.0
+      created: "2024-05-13T17:03:32.639256425Z"
+      dependencies:
+        - name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 2b620924a18052c83d7d589b655007b6758bcead9664811e21c311cbe87665d7
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.400.tgz
+      version: 0.2.400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.0
+      created: "2024-02-22T18:52:55.100852828Z"
+      dependencies:
+        - name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 5a176d6a7a463906b48a5b8e83529afb08864205fac05b71492d903283c17b1a
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.300.tgz
+      version: 0.2.300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.0
+      created: "2023-06-16T15:35:07.610396355Z"
+      dependencies:
+        - name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 0e4ad3da6d74142d5f1544d3c2889c679684fecafc087deff831fb703a11b414
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.200.tgz
+      version: 0.2.200
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.2.0
+      apiVersion: v2
+      appVersion: v0.2.0
+      created: "2023-06-09T20:34:06.565318975Z"
+      dependencies:
+        - name: kube-vip
+          repository: file://./charts/kube-vip
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 202c62b9e9fe17d9ccd0c8f24a88991495507d9049e5635c3f8ef4d10c85e119
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.100.tgz
+      version: 0.2.100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18.0-0 < 1.26.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/permits-os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 < 2.8.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+      apiVersion: v2
+      appVersion: v0.1.5
+      created: "2023-01-12T17:16:08.308334656Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 142f9df24db195f3ee0782fe5ab19b38cf36e6baaa70bd12057beb01afcf6d01
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1400.tgz
+      version: 0.1.1400
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18.0-0 < 1.24.0-0'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/permits-os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 < 2.7.0-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+      apiVersion: v2
+      appVersion: v0.1.4
+      created: "2022-07-07T17:12:55.124819914Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 0a27373a208bb9808785e857e0dd821d6368d7e0e207ec5c1a4389d727378d7e
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1300.tgz
+      version: 0.1.1300
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.1.8
+      apiVersion: v2
+      appVersion: v0.1.3
+      created: "2022-04-14T19:30:39.829163388Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 26aa3c9308f1f577a5936fa4c808a1438b32736fb5f1f0afcc36adeafec03ee9
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1100.tgz
+      version: 0.1.1100
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.1.8
+      apiVersion: v2
+      appVersion: v0.1.2
+      created: "2022-03-11T04:16:05.093709102Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: e8843de2a927286bd80d356ad32126481460fc148df7bfce6d9e71a3f108496c
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1000.tgz
+      version: 0.1.1000
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.1.8
+      apiVersion: v2
+      appVersion: v0.1.2
+      created: "2022-03-07T18:36:03.076776753Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 4cff8b8866fa0703e20c82c9b4c9e3bf79590c27e949d7d3eeeea387d592ac88
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.900.tgz
+      version: 0.1.900
+    - annotations:
+        catalog.cattle.io/certified: rancher
+        catalog.cattle.io/display-name: Harvester Cloud Provider
+        catalog.cattle.io/kube-version: '>= 1.18'
+        catalog.cattle.io/namespace: kube-system
+        catalog.cattle.io/os: linux
+        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
+        catalog.cattle.io/release-name: harvester-cloud-provider
+        catalog.cattle.io/ui-component: harvester-cloud-provider
+        catalog.cattle.io/upstream-version: 0.1.8
+      apiVersion: v2
+      appVersion: v0.1.1
+      created: "2021-12-15T19:52:38.913333684Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: a9ddd5d1ce9b587be016a3b398c47a5982379374b99caa4fa52f78fa873a8a49
+      keywords:
+        - infrastructure
+        - harvester
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.800.tgz
+      version: 0.1.800
+    - apiVersion: v2
+      appVersion: v0.1.1
+      created: "2021-11-02T16:15:04.680168017Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: d2966f75cdcc1124e69983a3c1ef229e2206f1903295475f8207f8fe8d10ba98
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.300.tgz
+      version: 0.1.300
+    - apiVersion: v2
+      appVersion: v0.1.1
+      created: "2021-09-07T20:10:03.440089002Z"
+      description: A Helm chart for Harvester Cloud Provider
+      digest: 16e3e6658222ea2f3d046f2084a54eaa78833b8184e423385e416ee59b6935b8
+      maintainers:
+        - name: harvester
+      name: harvester-cloud-provider
+      type: application
+      urls:
+        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.200.tgz
+      version: 0.1.200
   rke2-traefik:
     - annotations:
         addons.kubernetes.vmware.com/addon-config-definition: H4sIAAAAAAACA+VYS2/bOBC+51cQRhe5WNo8usBCwB7aGOgG2G6DtJuiKPZAS2Oba4lk+XBiOP7vOyRlPWwprZ09JNlcYg3n8Q3nI6UZKtkNKM0ETwjNMsF1PLdjUBwM6HhR3FIFcSqKnxenNJczeno0ZzxLyBuneyH4hE1HMGGcGXRxVIChGTU0OSKE0wISYhTF5Xn8+jw+j09KsZY0xbXgPdJLbaCIFnMdSTvOWXqkJaTOhU5nUHhnhAgJ/M3V5c35x4aQELOU6EmM/4HUlCKpUFcZBnqjRMgM8uKDdBgbQkIy0KliXp6QkI1V1D2SiVDEzID8jpbXkAPVQBRoYVUKDQ8d8YPjCbW5Schq3ZB2IXN/jGtD87wt/GF0G3NCU1+EtpMegP0gHwLq/lIF1MCfVRl3FLaAf54BIkW4ojT1wA1VUzA1GwibEGZIJkATLgyBO6ZNh+uQzlgIrAjvDF3mZJSF1nqI2Iu7hflTJ0LukU8taEPS3CJrFbnF1KAuRTqjypBbhtUYw6YwkHXWRBvF+PSoF78/OC0G39DcwgMERkiiCEAWXtVtuqTa/3cYPbxD2XsX1TdDJPEsgFpAZPmci1seTRjkmd7Z9z4mZSBzsSyAm+S/IOxB2L7HdIUYWUrRcBVAMW5gCmpYAzlrA5EiGzGtrC/IW5shgZ5uesDpGLlZZVceqmH7DK137Ap69xenC8pyZ4/mLXS4R5FQUSB3cNHweLreuvimmIy+yJGjL2+jmB4FhZBfv/mE5rrDPrxBV83bYrhzQWwRUIkFy/CF/nR3s3Z5cT1Keq/4TqgPw30U5O/BfgwRakiXgfD/t7Tf4Wv/li5fWtod53banenzvszKpF7oNX3ANevwst1vyKezF5sO6vmctoCsrwp/CJq9pTnlKag2tE1Ppp/yd+Q31zM8s1s/lXbPb7uTk2Ld6aqAQqjlnt7Ofn3Pdt3lrGDPbScPSf+X07OQvh/KXIZG8gpUwbQf1vhANEXe6yuBXUojeESEwk/AhJxUaJTN2+AiQiV7p4SVmNbXweDvnjNFvqZ+7lBQqds6C1Bjt44tzrBs7IfYa5p0NiRWZv4xgxxTdXYGCpmj7IM10prr9pmNyl77IvTUQadGSxsjqsVpJQ5zqI+Aset6h7v8eLWKS2exk6zXEUr8yGrzHPrj45Zh51jK9d31PsIE2328hD55soV+/BomlYJOhVuopgybKVWZfkLuo1rXV35UjsuqffU+4yUtctSuFlaryI1I4hCSrNfbK7gbcFetD+pxwaCt/JDiPTHiCwbGH06LG/J6OxLgF09T5uVbKjx7nFVEtJXuDauFqnZyL1aEYdl7KvcnhghTwuO+mo+Yqi+YzrpmrYoeUrhyUjnY1laUT4G8msNySF55opDkt30cYDi3QZeohid6sHHSHUbbcYiEP6pguxaeVA4TCmP3M9jhU+LpVod0H2SDhrv1GtclHgIzIYOfFs2le/LNClOqlOwpfXcpdDDuR0hYA++B2ofzYZCHI9xH9C9pvaaluhcAAA==
@@ -32654,674 +33352,6 @@ entries:
       urls:
         - assets/rke2-flannel/flannel-v0.24.000.tgz
       version: v0.24.000
-  harvester-cloud-provider:
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.17
-      apiVersion: v2
-      appVersion: v0.2.10
-      created: "2026-11-10T22:26:19.238336086Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-          version: 0.11.0
-      description: A Helm chart for Harvester Cloud Provider
-      digest: bd1ab3f024d985bf279f7ebdf4d2cca6ea381ea3c941d8023545328a6277ebcd
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1701.tgz
-      version: 0.2.1701
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.17
-      apiVersion: v2
-      appVersion: v0.2.10
-      created: "2026-10-27T15:15:09.121605774Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 0697caec6138e9153512e262fd0c5fb7367ad1dc40dbd703346ade7cbfd2a9d3
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1700.tgz
-      version: 0.2.1700
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.16
-      apiVersion: v2
-      appVersion: v0.2.9
-      created: "2026-10-08T16:58:57.098414571Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: a606ac75e458be581aa02b62a8a55148633bf15e8257c7bee5055d61c5a1769d
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1600.tgz
-      version: 0.2.1600
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.15
-      apiVersion: v2
-      appVersion: v0.2.8
-      created: "2026-08-14T17:36:10.630892991Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: e63b3da8bc2ab6ff23d99b44e68914a8b1051f5bcdf5884923a27c7a239dcc5f
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1500.tgz
-      version: 0.2.1500
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.14
-      apiVersion: v2
-      appVersion: v0.2.7
-      created: "2026-07-09T05:13:40.324664004Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 149fa8a264f15d66794eb8a63eda3d2a1a466073a502f6d7020b2d863071d48c
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1400.tgz
-      version: 0.2.1400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.13
-      apiVersion: v2
-      appVersion: v0.2.7
-      created: "2026-07-08T18:28:18.907297809Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 47875ad18ae7d71c5d0087449e5242ff3a4ccb471ac9f69d182aba834f7ff0bc
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1300.tgz
-      version: 0.2.1300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.12
-      apiVersion: v2
-      appVersion: v0.2.6
-      created: "2026-06-22T19:55:10.570665644Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 6c55cec5c1ad158f5a3398a4d14ac522f6719fbbbbf3274ba959913cc2fb7403
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1200.tgz
-      version: 0.2.1200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.11
-      apiVersion: v2
-      appVersion: v0.2.5
-      created: "2025-09-12T17:54:25.518876042Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: ec48b873392d210ce658dbba9dfdef3acc6252cc5bcb1049526c98159ddc7890
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1100.tgz
-      version: 0.2.1100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.10
-      apiVersion: v2
-      appVersion: v0.2.4
-      created: "2025-05-08T18:48:13.731095022Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://dependency_charts/kube-vip
-          version: 0.6.4
-      description: A Helm chart for Harvester Cloud Provider
-      digest: ac7fee164b9c80a3cf7b17e0c0f11aaebefb9372bb4522e4c47023d2ff836131
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.1000.tgz
-      version: 0.2.1000
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.4
-      created: "2025-01-09T16:37:02.036900086Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://dependency_charts/kube-vip
-          version: 0.6.4
-      description: A Helm chart for Harvester Cloud Provider
-      digest: a86f131ea24843f4fc003f336ac8defb65a846a4676f92b3b8ebbfb26b5922e6
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.900.tgz
-      version: 0.2.900
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.4
-      created: "2025-01-09T03:11:02.010703005Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://dependency_charts/kube-vip
-          version: 0.6.4
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 03aa0d8797614caae19d002bb05a2b267d26dbead6320b4c2973167f5644176a
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.800.tgz
-      version: 0.2.800
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.4
-      created: "2025-01-07T01:47:30.734415528Z"
-      dependencies:
-        - condition: kube-vip.enabled
-          name: kube-vip
-          repository: file://./charts/kube-vip
-          version: 0.6.4
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 979e45ec0f7c4350b7434986cb5ec8d8c0bb9de06b9e6980742dde7ff4d92bf4
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.700.tgz
-      version: 0.2.700
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.0
-      created: "2024-08-29T15:18:17.808689901Z"
-      dependencies:
-        - name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 41b516e5f440e1dfec157e01e3c66d9a9abee10150d9d56d061539a94b7e2adf
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.600.tgz
-      version: 0.2.600
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.29.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.10.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.0
-      created: "2024-05-13T17:03:32.639256425Z"
-      dependencies:
-        - name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 2b620924a18052c83d7d589b655007b6758bcead9664811e21c311cbe87665d7
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.400.tgz
-      version: 0.2.400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.0
-      created: "2024-02-22T18:52:55.100852828Z"
-      dependencies:
-        - name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 5a176d6a7a463906b48a5b8e83529afb08864205fac05b71492d903283c17b1a
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.300.tgz
-      version: 0.2.300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.0
-      created: "2023-06-16T15:35:07.610396355Z"
-      dependencies:
-        - name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 0e4ad3da6d74142d5f1544d3c2889c679684fecafc087deff831fb703a11b414
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.200.tgz
-      version: 0.2.200
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.23.0-0 < 1.27.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.7.0-0 < 2.8.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.2.0
-      apiVersion: v2
-      appVersion: v0.2.0
-      created: "2023-06-09T20:34:06.565318975Z"
-      dependencies:
-        - name: kube-vip
-          repository: file://./charts/kube-vip
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 202c62b9e9fe17d9ccd0c8f24a88991495507d9049e5635c3f8ef4d10c85e119
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.2.100.tgz
-      version: 0.2.100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18.0-0 < 1.26.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/permits-os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 < 2.8.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-      apiVersion: v2
-      appVersion: v0.1.5
-      created: "2023-01-12T17:16:08.308334656Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 142f9df24db195f3ee0782fe5ab19b38cf36e6baaa70bd12057beb01afcf6d01
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1400.tgz
-      version: 0.1.1400
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18.0-0 < 1.24.0-0'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/permits-os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 < 2.7.0-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-      apiVersion: v2
-      appVersion: v0.1.4
-      created: "2022-07-07T17:12:55.124819914Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 0a27373a208bb9808785e857e0dd821d6368d7e0e207ec5c1a4389d727378d7e
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1300.tgz
-      version: 0.1.1300
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.1.8
-      apiVersion: v2
-      appVersion: v0.1.3
-      created: "2022-04-14T19:30:39.829163388Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 26aa3c9308f1f577a5936fa4c808a1438b32736fb5f1f0afcc36adeafec03ee9
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1100.tgz
-      version: 0.1.1100
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.1.8
-      apiVersion: v2
-      appVersion: v0.1.2
-      created: "2022-03-11T04:16:05.093709102Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: e8843de2a927286bd80d356ad32126481460fc148df7bfce6d9e71a3f108496c
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.1000.tgz
-      version: 0.1.1000
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.1.8
-      apiVersion: v2
-      appVersion: v0.1.2
-      created: "2022-03-07T18:36:03.076776753Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 4cff8b8866fa0703e20c82c9b4c9e3bf79590c27e949d7d3eeeea387d592ac88
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.900.tgz
-      version: 0.1.900
-    - annotations:
-        catalog.cattle.io/certified: rancher
-        catalog.cattle.io/display-name: Harvester Cloud Provider
-        catalog.cattle.io/kube-version: '>= 1.18'
-        catalog.cattle.io/namespace: kube-system
-        catalog.cattle.io/os: linux
-        catalog.cattle.io/rancher-version: '>= 2.6.1-0 <= 2.6.99-0'
-        catalog.cattle.io/release-name: harvester-cloud-provider
-        catalog.cattle.io/ui-component: harvester-cloud-provider
-        catalog.cattle.io/upstream-version: 0.1.8
-      apiVersion: v2
-      appVersion: v0.1.1
-      created: "2021-12-15T19:52:38.913333684Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: a9ddd5d1ce9b587be016a3b398c47a5982379374b99caa4fa52f78fa873a8a49
-      keywords:
-        - infrastructure
-        - harvester
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.800.tgz
-      version: 0.1.800
-    - apiVersion: v2
-      appVersion: v0.1.1
-      created: "2021-11-02T16:15:04.680168017Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: d2966f75cdcc1124e69983a3c1ef229e2206f1903295475f8207f8fe8d10ba98
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.300.tgz
-      version: 0.1.300
-    - apiVersion: v2
-      appVersion: v0.1.1
-      created: "2021-09-07T20:10:03.440089002Z"
-      description: A Helm chart for Harvester Cloud Provider
-      digest: 16e3e6658222ea2f3d046f2084a54eaa78833b8184e423385e416ee59b6935b8
-      maintainers:
-        - name: harvester
-      name: harvester-cloud-provider
-      type: application
-      urls:
-        - assets/harvester-cloud-provider/harvester-cloud-provider-0.1.200.tgz
-      version: 0.1.200
   rke2-canal-1.19-1.20:
     - apiVersion: v1
       appVersion: v3.13.3
