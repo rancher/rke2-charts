@@ -47,7 +47,7 @@
          {{- end -}}
  
          {{- if .hostPort -}}
-@@ -280,3 +278,233 @@
+@@ -281,3 +279,233 @@
      {{ template "coredns.fullname" . }}
  {{- end -}}
  {{- end -}}

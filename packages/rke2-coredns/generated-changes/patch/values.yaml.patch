@@ -8,7 +8,7 @@
 +  repository: rancher/hardened-coredns
    # Overrides the image tag whose default is the chart appVersion.
 -  tag: ""
-+  tag: "v1.14.7-build20261208"
++  tag: "v1.14.7-build20261211"
    pullPolicy: IfNotPresent
    ## Optionally specify an array of imagePullSecrets.
    ## Secrets must be manually created in the namespace.
@@ -97,7 +97,7 @@
  
  # https://kubernetes.io/docs/tasks/run-application/configure-pdb/#specifying-a-poddisruptionbudget
  podDisruptionBudget: {}
-@@ -353,7 +368,7 @@
+@@ -356,7 +371,7 @@
  # See https://github.com/kubernetes-incubator/cluster-proportional-autoscaler
  autoscaler:
    # Enabled the cluster-proportional-autoscaler
@@ -106,18 +106,18 @@
  
    # Number of autoscaler pods. null omits replicas (Kubernetes defaults to one).
    # Multiple replicas run independent scaling loops without leader election.
-@@ -402,8 +417,8 @@
+@@ -405,8 +420,8 @@
    #   - --nodelabels=topology.kubernetes.io/zone=us-east-1a
  
    image:
 -    repository: registry.k8s.io/cpa/cluster-proportional-autoscaler
 -    tag: "v1.9.0"
 +    repository: rancher/hardened-cluster-autoscaler
-+    tag: "v1.11.0-build20261208"
++    tag: "v1.11.0-build20261211"
      pullPolicy: IfNotPresent
      ## Optionally specify an array of imagePullSecrets.
      ## Secrets must be manually created in the namespace.
-@@ -421,19 +436,26 @@
+@@ -424,19 +439,26 @@
  
    # Node labels for pod assignment
    # Ref: https://kubernetes.io/docs/user-guide/node-selection/
@@ -150,7 +150,7 @@
  
    # Options for autoscaler configmap
    configmap:
-@@ -445,8 +467,8 @@
+@@ -448,8 +470,8 @@
    livenessProbe:
      enabled: true
      initialDelaySeconds: 10
@@ -161,7 +161,7 @@
      failureThreshold: 3
      successThreshold: 1
  
-@@ -484,3 +506,113 @@
+@@ -487,3 +509,113 @@
  
  # Configures initcontainers for the coredns deployment.
  initContainers: []
@@ -253,11 +253,11 @@
 +
 +  image:
 +    repository: rancher/hardened-dns-node-cache
-+    tag: "1.27.2-r2-build20261208"
++    tag: "1.27.2-r2-build20261211"
 +
 +  initimage:
 +    repository: rancher/hardened-dns-node-cache
-+    tag: "1.27.2-r2-build20261208"
++    tag: "1.27.2-r2-build20261211"
 +
 +  # Node labels for pod assignment
 +  # Ref: https://kubernetes.io/docs/user-guide/node-selection/
