@@ -32,8 +32,8 @@
    {{- end }}
 -  {{- if .Values.service.ipFamilyPolicy }}
 -  ipFamilyPolicy: {{ .Values.service.ipFamilyPolicy }}
-+  ipFamilyPolicy: {{ template "ipFamilyPolicy" . }}
 -  {{- end }}
++  ipFamilyPolicy: {{ template "ipFamilyPolicy" . }}
    {{- if .Values.service.trafficDistribution }}
    trafficDistribution: {{ .Values.service.trafficDistribution }}
    {{- end }}
