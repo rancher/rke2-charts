@@ -1,4 +1,4 @@
 url: https://github.com/rancher/rke2-security-responder.git
 subdirectory: charts/rke2-security-responder
-commit: e0bb9ea529923f65464a22b299ef4e8457cfbe63
+commit: 9248749f35980644e4fadf7a0dfb7634e4458e8e
 packageVersion: 01
