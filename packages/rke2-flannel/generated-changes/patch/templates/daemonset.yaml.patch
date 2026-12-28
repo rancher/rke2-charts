@@ -1,6 +1,6 @@
 --- charts-original/templates/daemonset.yaml
 +++ charts/templates/daemonset.yaml
-@@ -37,20 +37,13 @@
+@@ -32,20 +32,13 @@
        {{- end }}
        serviceAccountName: flannel
        initContainers:
@@ -25,7 +25,7 @@
          command:
          - /opt/bin/install-conf
          args:
-@@ -61,10 +54,9 @@
+@@ -56,10 +49,9 @@
            mountPath: /etc/cni/net.d
          - name: flannel-cfg
            mountPath: /etc/kube-flannel/
@@ -37,7 +37,7 @@
          command:
          - "/opt/bin/flanneld"
          {{- range .Values.flannel.args }}
-@@ -98,7 +90,7 @@
+@@ -93,7 +85,7 @@
            {{- end }}
          {{- end }}
          securityContext:
@@ -46,7 +46,7 @@
            capabilities:
              add: ["NET_ADMIN", "NET_RAW"]
          env:
-@@ -121,44 +113,14 @@
+@@ -116,44 +108,14 @@
            mountPath: /etc/kube-flannel/
          - name: xtables-lock
            mountPath: /run/xtables.lock
