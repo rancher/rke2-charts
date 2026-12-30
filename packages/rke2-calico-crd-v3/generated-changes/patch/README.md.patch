@@ -1,0 +1,25 @@
+--- charts-original/README.md
++++ charts/README.md
+@@ -4,3 +4,22 @@
+ 
+ - projectalico.org/v3 API group
+ - operator.tigera.io/v1 API group
++
++# RKE2 packaging
++
++Helm stores both chart templates and rendered manifests in its release Secret.
++The full Calico CRD chart exceeds Kubernetes' 1 MiB Secret limit and cannot be
++installed. To bring the release below that limit:
++
++- All schema descriptions were removed from the projectcalico.org/v3 CRDs in
++  `templates/calico/` (`additionalPrinterColumns` descriptions are kept).
++- In the operator.tigera.io CRDs, 633 occurrences of the 29 longest schema
++  descriptions that duplicate standard Kubernetes documentation were removed.
++  The remaining 3,562 descriptions are retained.
++
++Validation rules, defaults, examples, and resource properties are unchanged.
++Only the documentation shown by `kubectl explain` is reduced.
++
++Surviving YAML lines retain their original formatting.
++
++Recheck the Helm release size when updating upstream CRDs.

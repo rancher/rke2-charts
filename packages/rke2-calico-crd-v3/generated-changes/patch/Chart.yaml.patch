@@ -1,0 +1,15 @@
+--- charts-original/Chart.yaml
++++ charts/Chart.yaml
+@@ -2,11 +2,5 @@
+ appVersion: v3.33.1
+ description: Installs projectcalico.org/v3 and operator.tigera.io Custom Resource
+   Definitions (CRDs)
+-home: https://docs.tigera.io/calico
+-icon: https://docs.tigera.io/img/calico-logo.png
+-name: projectcalico.org.v3
+-sources:
+-- https://github.com/projectcalico/calico/tree/master/charts/projectcalico.org.v3
+-- https://github.com/tigera/operator
+-- https://github.com/projectcalico/calico
++name: rke2-calico-crd-v3
+ version: v3.33.1

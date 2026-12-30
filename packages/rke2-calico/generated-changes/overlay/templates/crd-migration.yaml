@@ -1,0 +1,85 @@
+{{- $v1Crd := lookup "apiextensions.k8s.io/v1" "CustomResourceDefinition" "" "ippools.crd.projectcalico.org" }}
+{{- if and .Values.migrateToV3 $v1Crd }}
+{{- $name := printf "%s-calico-v3" (.Release.Name | trunc 40 | trimSuffix "-") }}
+{{- $registry := .Values.global.systemDefaultRegistry | default "docker.io" | trimSuffix "/" }}
+{{- $image := .Values.migration | default dict }}
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: {{ $name }}-migrator
+  namespace: {{ .Release.Namespace }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "1"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ $name }}-migrator
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "1"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+  - kind: ServiceAccount
+    name: {{ $name }}-migrator
+    namespace: {{ .Release.Namespace }}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ $name }}-migration
+  namespace: {{ .Release.Namespace }}
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-weight": "5"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 2400
+  template:
+    spec:
+      serviceAccountName: {{ $name }}-migrator
+      restartPolicy: Never
+      # The rke2-calico-crd-v3 HelmChart bundled with rke2 is read from the
+      # server node's data dir, so the job must run on a control-plane node.
+      nodeSelector:
+        node-role.kubernetes.io/control-plane: "true"
+      tolerations:
+        - key: node-role.kubernetes.io/control-plane
+          operator: Exists
+          effect: NoSchedule
+        - key: node-role.kubernetes.io/etcd
+          operator: Exists
+          effect: NoExecute
+        - key: CriticalAddonsOnly
+          operator: Exists
+      containers:
+        - name: migrator
+          image: {{ printf "%s/%s:%s" $registry ($image.image | default "rancher/hardened-calico-migration") ($image.tag | default "v3.33.1-build20261222") | quote }}
+          env:
+            - name: RKE2_DATA_DIR
+              value: /var/lib/rancher/rke2
+          securityContext:
+            # The rke2 data dir is root-owned with mode 0700.
+            runAsUser: 0
+            runAsNonRoot: false
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: rke2-data
+              mountPath: /var/lib/rancher/rke2
+              readOnly: true
+      volumes:
+        - name: rke2-data
+          hostPath:
+            path: {{ .Values.global.rke2DataDir | default "/var/lib/rancher/rke2" | quote }}
+            type: Directory
+{{- end }}

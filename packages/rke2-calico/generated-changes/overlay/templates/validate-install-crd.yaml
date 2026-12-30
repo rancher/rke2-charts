@@ -1,5 +1,29 @@
 #{{- if gt (len (lookup "rbac.authorization.k8s.io/v1" "ClusterRole" "" "")) 0 -}}
 # {{- $found := dict -}}
+# {{- if lookup "apiextensions.k8s.io/v1" "CustomResourceDefinition" "" "felixconfigurations.projectcalico.org" -}}
+# {{- set $found "projectcalico.org/v3/BGPConfiguration" false -}}
+# {{- set $found "projectcalico.org/v3/BGPFilter" false -}}
+# {{- set $found "projectcalico.org/v3/BGPPeer" false -}}
+# {{- set $found "projectcalico.org/v3/BlockAffinity" false -}}
+# {{- set $found "projectcalico.org/v3/CalicoNodeStatus" false -}}
+# {{- set $found "projectcalico.org/v3/ClusterInformation" false -}}
+# {{- set $found "projectcalico.org/v3/FelixConfiguration" false -}}
+# {{- set $found "projectcalico.org/v3/GlobalNetworkPolicy" false -}}
+# {{- set $found "projectcalico.org/v3/GlobalNetworkSet" false -}}
+# {{- set $found "projectcalico.org/v3/HostEndpoint" false -}}
+# {{- set $found "projectcalico.org/v3/IPAMBlock" false -}}
+# {{- set $found "projectcalico.org/v3/IPAMConfiguration" false -}}
+# {{- set $found "projectcalico.org/v3/IPAMHandle" false -}}
+# {{- set $found "projectcalico.org/v3/IPPool" false -}}
+# {{- set $found "projectcalico.org/v3/IPReservation" false -}}
+# {{- set $found "projectcalico.org/v3/KubeControllersConfiguration" false -}}
+# {{- set $found "projectcalico.org/v3/NetworkPolicy" false -}}
+# {{- set $found "projectcalico.org/v3/NetworkSet" false -}}
+# {{- set $found "projectcalico.org/v3/StagedGlobalNetworkPolicy" false -}}
+# {{- set $found "projectcalico.org/v3/StagedKubernetesNetworkPolicy" false -}}
+# {{- set $found "projectcalico.org/v3/StagedNetworkPolicy" false -}}
+# {{- set $found "projectcalico.org/v3/Tier" false -}}
+# {{- else -}}
 # {{- set $found "crd.projectcalico.org/v1/BGPConfiguration" false -}}
 # {{- set $found "crd.projectcalico.org/v1/BGPFilter" false -}}
 # {{- set $found "crd.projectcalico.org/v1/BGPPeer" false -}}
@@ -23,6 +47,7 @@
 # {{- set $found "crd.projectcalico.org/v1/StagedNetworkPolicy" false -}}
 # {{- set $found "crd.projectcalico.org/v1/Tier" false -}}
 # {{- set $found "policy.networking.k8s.io/v1alpha2/ClusterNetworkPolicy" false -}}
+# {{- end -}}
 # {{- set $found "operator.tigera.io/v1/APIServer" false -}}
 # {{- set $found "operator.tigera.io/v1/GatewayAPI" false -}}
 # {{- set $found "operator.tigera.io/v1/Goldmane" false -}}
